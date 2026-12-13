@@ -1,0 +1,19 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sharjmaster.app.twa",
+      "sha256_cert_fingerprints": ["BE:DE:FC:EE:EA:22:00:F6:05:91:D7:D7:53:BD:8D:83:B8:08:B2:BE:F9:08:69:0B:35:90:0D:C3:60:22:91:3B"]
+    }
+  },
+  {
+    "relation": [
+      "check_validation"
+    ],
+    "target": {
+      "namespace": "cafebazaar_twa",
+      "package_name": "com.sharjmaster.app.twa"
+    }
+  }
+]

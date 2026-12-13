@@ -1,0 +1,2 @@
+(window["webpackJsonp"]=window["webpackJsonp"]||[]).push([["chunk-2d0ac971"],{"19d7":function(n,u,a){"use strict";a.r(u);var c=function(){var n=this,u=n._self._c;return u("div",[n._v(" salam ")])},l=[],s={},t=s,e=a("2877"),i=Object(e["a"])(t,c,l,!1,null,null,null);u["default"]=i.exports}}]);
+//# sourceMappingURL=chunk-2d0ac971.c56ced98.js.map

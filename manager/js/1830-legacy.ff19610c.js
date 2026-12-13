@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunkvuexy_vuejs_react_html_laravel_admin_dashboard_template"]=self["webpackChunkvuexy_vuejs_react_html_laravel_admin_dashboard_template"]||[]).push([[1830],{21830:function(e,a,l){l.r(a),l.d(a,{default:function(){return v}});var t=function(){var e=this,a=e._self._c;return a("div",[e._v(" hi ")])},u=[],_={},n=_,r=l(81656),s=(0,r.A)(n,t,u,!1,null,null,null),v=s.exports}}]);
+//# sourceMappingURL=1830-legacy.ff19610c.js.map

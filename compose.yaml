@@ -1,0 +1,39 @@
+services:
+  web:
+    image: mahoor13/nginx-php-fpm:php83-36
+    working_dir: /app
+    env_file: .env
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:18102:8000"
+    volumes:
+      - ./www:/app
+      - ./runtime/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - db_net
+      - nginx_net
+  app:
+    image: nginx:stable-alpine-slim
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:18104:80"
+    volumes:
+      - ./app:/app:ro
+      - ./runtime/static.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - nginx_net
+  manager:
+    image: nginx:stable-alpine-slim
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:18105:80"
+    volumes:
+      - ./manager:/app:ro
+      - ./runtime/static.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - nginx_net
+networks:
+  db_net:
+    external: true
+  nginx_net:
+    external: true

@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+vendor/
+node_modules/
+api/public/storage
+api/storage/logs/
+api/storage/framework/
+api/storage/app/
+*.log
+*.sql
+*.tar.gz

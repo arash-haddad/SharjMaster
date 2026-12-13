@@ -1,0 +1,150 @@
+@font-face {
+    font-family: "IRANSansXV";
+    src: 
+        url("/fonts/Variable/webfont/IRANSansXV.woff2") format('woff2'),
+        url("/fonts/Variable/webfont/IRANSansXV.woff") format('woff');
+}
+body, html, .app-container .content-container .side-menu .navbar-nav li a, .btn {
+    font-family: IRANSansXV;
+}
+.voyager .side-menu.sidebar-inverse {
+    background-color: white !important;
+    background: linear-gradient(0,white,white) !important;
+}
+.voyager .side-menu.sidebar-inverse .navbar li.active > a {
+    color: #012;
+	background: none;
+}
+.voyager .side-menu.sidebar-inverse .navbar li > a:hover {
+	color: #023;
+	background: #eef4f7;
+}
+.expanded .side-menu .panel.widget .dimmer, .side-menu:hover .panel.widget .dimmer {
+    background: none;
+}
+.panel.widget h4 {
+    color: #012;
+}
+.p-0 {
+    padding: 0 !important;
+}
+.m-0 {
+    margin: 0 !important;
+}
+.px-1 {
+    padding-left: 4px !important;
+    padding-right: 4px !important;
+}
+.mb-1 {
+    margin-bottom: 4px !important;
+}
+.inline-white {
+    display: inline-block;
+    background-color: white;
+}
+.text-big {
+    font-size: 1.2em;
+}
+
+.dropdown a[href="#-1-dropdown-element"] {
+    visibility: hidden;
+}
+
+.panel.widget .btn-default {
+    margin-top: 20px;
+}
+.panel.widget .btn-default[disabled] {
+    color: #666;
+}
+.app-footer{
+    display: none;
+}
+.side-menu a[href="#blocked"] {
+    cursor: not-allowed;
+}
+@media screen and (max-width: 768px) {
+    .app-container.expanded .content-container .side-menu {
+        width: 100%;
+    }
+    .app-container.expanded .content-container .side-menu .side-menu-container:before,
+    .app-container.expanded .content-container .side-menu .side-menu-container:after {
+        display: block;
+        content: " ";
+        position: absolute;
+        z-index: 99999;
+        border-top: 3px solid white;
+        top: 28px;
+        right: 28px;
+        width: 28px;
+        transform: rotate(45deg);
+        cursor: pointer;
+    }
+    .app-container.expanded .content-container .side-menu .side-menu-container:after {
+        transform: rotate(-45deg);
+    }
+
+    .app-container .content-container .side-body.padding-top {
+        margin-left: -16px !important;
+        margin-right: 0 !important;
+    }
+
+    [class*="col-"]:not(:first-child) {
+        padding-right: 8px;
+    }
+    [class*="col-"]:not(:last-child) {
+        padding-left: 8px;
+    }
+
+    .app-container:not(.expanded) .content-container .side-menu:hover {
+        width: 0;
+    }
+
+}
+
+/*************  RTL ***************/
+
+html[dir=rtl]{
+    font-feature-settings: "ss03";
+}
+
+html[dir="rtl"] .app-container .side-body {
+    margin-left: 12px;
+    margin-right: 50px;
+}
+
+html[dir="rtl"] .navbar-left {
+    float: left;
+}
+
+html[dir="rtl"] .navbar .navbar-nav > li > a {
+    padding: 0 20px 0 10px;
+}
+
+html[dir="rtl"] .navbar-nav.navbar-right, html[dir="rtl"] .navbar-nav.navbar-left {
+    right: unset;
+    left: 0;
+}
+
+html[dir="rtl"] .navbar .dropdown-menu.dropdown-menu-animated {
+    margin-right: 0;
+    margin-left: 5px;
+}
+
+@media screen and (max-width: 768px) {
+    html[dir="rtl"] .navbar {
+        padding-right: 0;
+    }
+    html[dir="rtl"] .app-container.expanded .content-container .side-menu .side-menu-container:before,
+    html[dir="rtl"] .app-container.expanded .content-container .side-menu .side-menu-container:after {
+        left: 28px;
+        right: unset;
+    }
+    html[dir="rtl"] .navbar-nav.navbar-right, html[dir="rtl"] .navbar-nav.navbar-left {
+        position: absolute;
+    }
+    html[dir="rtl"] .app-container .content-container .side-body.padding-top {
+        margin-left: 0 !important;
+        margin-right: -16px !important;
+    }
+}
+/************* /RTL ***************/
